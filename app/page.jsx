@@ -3,6 +3,7 @@ import { useState, useEffect, useRef } from 'react';
 import VoiceAdvisoryButton from './components/VoiceAdvisoryButton';
 import { downloadSoilHealthPdf } from '../lib/generateSoilReport';
 import { analyzeDegradationTrend } from '../lib/degradationTrend';
+import GoogleAuthButton from './components/GoogleAuthButton';
 
 const SOIL_ADVISORY_DB = {
   'black soil': {
@@ -204,7 +205,6 @@ function translateCropToKannada(cropName) {
     out = out.replace(new RegExp(escaped, 'gi'), knVal);
   });
 
-  // Clean up parentheses, trailing '&', or leftover English words
   out = out
     .replace(/\([^)]*\)/g, '')
     .replace(/[A-Za-z]+/g, '')
@@ -752,105 +752,192 @@ export default function Dashboard() {
 
   if (!currentUser) {
     return (
-      <div className={`min-h-screen relative overflow-hidden flex items-center justify-center p-4 md:p-8 transition-colors duration-300 ${isDarkMode ? 'bg-[#070d0b] text-white' : 'bg-[#eef4f0] text-slate-900'}`}>
+      <div
+        className={`min-h-screen relative overflow-hidden flex items-center justify-center p-4 md:p-8 transition-colors duration-300 ${
+          isDarkMode ? 'bg-[#060c0a] text-white' : 'bg-[#eef5f1] text-slate-900'
+        }`}
+      >
         {isDarkMode && (
           <>
-            <div className="pointer-events-none absolute -top-32 -left-32 w-96 h-96 rounded-full bg-emerald-500/20 blur-[120px]" />
-            <div className="pointer-events-none absolute -bottom-32 -right-32 w-[28rem] h-[28rem] rounded-full bg-teal-500/15 blur-[130px]" />
+            <div className="pointer-events-none absolute -top-28 -left-28 w-96 h-96 rounded-full bg-emerald-500/20 blur-[130px]" />
+            <div className="pointer-events-none absolute -bottom-32 -right-24 w-[28rem] h-[28rem] rounded-full bg-teal-400/15 blur-[140px]" />
           </>
         )}
 
-        <div className={`relative z-10 max-w-5xl w-full grid grid-cols-1 lg:grid-cols-12 rounded-[2rem] border overflow-hidden transition-colors ${isDarkMode ? 'bg-slate-900/80 border-emerald-900/40 shadow-2xl shadow-black/60 backdrop-blur-2xl' : 'bg-white border-slate-200 shadow-lg shadow-slate-200/70'}`}>
-          <div className={`lg:col-span-5 p-8 md:p-10 flex flex-col justify-between relative overflow-hidden ${isDarkMode ? 'bg-gradient-to-br from-emerald-950 via-[#0b1f18] to-slate-950 text-white' : 'bg-emerald-50 border-r border-emerald-100 text-slate-900'}`}>
+        <div
+          className={`relative z-10 max-w-5xl w-full grid grid-cols-1 lg:grid-cols-12 rounded-[2.25rem] border overflow-hidden transition-all ${
+            isDarkMode
+              ? 'bg-slate-900/85 border-emerald-500/20 shadow-2xl shadow-black/70 backdrop-blur-2xl'
+              : 'bg-white border-slate-200/90 shadow-xl shadow-slate-200/70'
+          }`}
+        >
+          {/* Left Brand & Soil Spectrum Panel */}
+          <div
+            className={`lg:col-span-5 p-8 md:p-10 flex flex-col justify-between relative overflow-hidden ${
+              isDarkMode
+                ? 'bg-gradient-to-br from-emerald-950/90 via-[#0a1d17] to-slate-950 text-white'
+                : 'bg-gradient-to-br from-emerald-50 via-teal-50/70 to-white border-b lg:border-b-0 lg:border-r border-emerald-100 text-slate-900'
+            }`}
+          >
             <div className="space-y-6 relative z-10">
-              <div className={`inline-flex items-center space-x-2 px-3 py-1 rounded-full border text-xs font-bold tracking-wide ${isDarkMode ? 'bg-emerald-400/15 border-emerald-400/30 text-emerald-300' : 'bg-emerald-100 border-emerald-200 text-emerald-800'}`}>
-                <span className={`w-2 h-2 rounded-full ${isDarkMode ? 'bg-emerald-400 animate-ping' : 'bg-emerald-600'}`} />
-                <span>HYBRID AI + SHAP + POSTGRESQL</span>
+              <div
+                className={`inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border text-[11px] font-bold tracking-wider uppercase ${
+                  isDarkMode
+                    ? 'bg-emerald-400/15 border-emerald-400/30 text-emerald-300'
+                    : 'bg-emerald-100/80 border-emerald-200 text-emerald-800'
+                }`}
+              >
+                <span className={`w-2 h-2 rounded-full ${isDarkMode ? 'bg-emerald-400 animate-pulse' : 'bg-emerald-600'}`} />
+                <span>Vision • SHAP • Gemini AI</span>
               </div>
 
               <div className="space-y-3">
-                <div className={`w-12 h-12 rounded-2xl border flex items-center justify-center text-2xl ${isDarkMode ? 'bg-emerald-500/20 border-emerald-400/40 shadow-lg' : 'bg-white border-emerald-200 shadow-sm'}`}>
+                <div
+                  className={`w-14 h-14 rounded-2xl border flex items-center justify-center text-2xl ${
+                    isDarkMode
+                      ? 'bg-emerald-500/15 border-emerald-400/35 shadow-lg shadow-emerald-950/60'
+                      : 'bg-white border-emerald-200 shadow-sm'
+                  }`}
+                >
                   🌱
                 </div>
-                <h1 className="text-3xl md:text-4xl font-black tracking-tight leading-tight">
+                <h1 className="text-3xl md:text-4xl font-black tracking-tight leading-none">
                   SoilSense <span className={isDarkMode ? 'text-emerald-400' : 'text-emerald-700'}>AI</span>
                 </h1>
-                <p className={`text-sm leading-relaxed ${isDarkMode ? 'text-emerald-100/80' : 'text-slate-600'}`}>
-                  Deep-learning soil image classification, gradient-boosted NPK/pH diagnostics with SHAP explainability, and LLM-powered agronomic advisories.
+                <p className={`text-sm leading-relaxed ${isDarkMode ? 'text-emerald-100/75' : 'text-slate-600'}`}>
+                  Smart soil classification, NPK & pH diagnostics with SHAP explainability, and localized crop & voice guidance.
                 </p>
               </div>
             </div>
 
-            <div className={`my-8 p-5 rounded-2xl border space-y-3 relative z-10 ${isDarkMode ? 'bg-black/30 border-emerald-400/20 backdrop-blur-md' : 'bg-white border-emerald-200/80 shadow-sm'}`}>
+            <div
+              className={`my-8 p-5 rounded-2xl border space-y-3 relative z-10 ${
+                isDarkMode
+                  ? 'bg-black/35 border-emerald-400/20 backdrop-blur-md'
+                  : 'bg-white/90 border-emerald-200/80 shadow-xs'
+              }`}
+            >
               <div className="flex items-center justify-between text-xs">
-                <span className={`font-bold uppercase tracking-wider ${isDarkMode ? 'text-emerald-300' : 'text-emerald-800'}`}>Dual AI Pipeline</span>
-                <span className={`font-mono ${isDarkMode ? 'text-emerald-200/70' : 'text-slate-500'}`}>224×224 CNN + SHAP + LLM</span>
+                <span className={`font-bold uppercase tracking-wider ${isDarkMode ? 'text-emerald-300' : 'text-emerald-800'}`}>
+                  Soil pH Spectrum
+                </span>
+                <span className={`font-mono text-[11px] ${isDarkMode ? 'text-emerald-200/70' : 'text-slate-500'}`}>
+                  0 – 14 Scale
+                </span>
               </div>
               <div className="h-2.5 w-full rounded-full bg-gradient-to-r from-rose-500 via-emerald-400 to-indigo-500 relative">
                 <div className="w-4 h-4 rounded-full bg-white border-2 border-emerald-900 shadow-sm absolute -top-0.5 left-[48%]" />
               </div>
+              <div className={`flex justify-between text-[10px] font-mono ${isDarkMode ? 'text-slate-400' : 'text-slate-500'}`}>
+                <span>Acidic</span>
+                <span>Neutral (~6.5–7.5)</span>
+                <span>Alkaline</span>
+              </div>
             </div>
 
-            <div className={`flex items-center justify-between text-xs relative z-10 ${isDarkMode ? 'text-emerald-200/70' : 'text-slate-600'}`}>
-              <span>Language: EN / ಕನ್ನಡ / हिन्दी</span>
+            <div className={`flex items-center justify-between gap-2 text-xs relative z-10 ${isDarkMode ? 'text-emerald-200/75' : 'text-slate-600'}`}>
+              <span className="font-medium">EN • ಕನ್ನಡ • हिन्दी</span>
               <button
                 type="button"
                 onClick={() => setIsDarkMode(!isDarkMode)}
-                className={`px-3 py-1.5 rounded-xl font-semibold transition ${isDarkMode ? 'bg-white/10 hover:bg-white/20 text-white' : 'bg-white hover:bg-slate-100 text-slate-800 border border-slate-200 shadow-sm'}`}
+                className={`px-3.5 py-1.5 rounded-xl font-bold transition ${
+                  isDarkMode
+                    ? 'bg-white/10 hover:bg-white/20 text-white border border-white/10'
+                    : 'bg-white hover:bg-slate-50 text-slate-800 border border-slate-200 shadow-2xs'
+                }`}
               >
-                {isDarkMode ? '☀️ Light' : '🌙 Dark'}
+                {isDarkMode ? '☀️ Light Mode' : '🌙 Dark Mode'}
               </button>
             </div>
           </div>
 
+          {/* Right Auth Form & Google Button */}
           <div className="lg:col-span-7 p-8 md:p-10 flex flex-col justify-center">
-            <div className="max-w-md w-full mx-auto space-y-6">
-              <div className="flex items-center justify-between">
+            <div className="max-w-md w-full mx-auto space-y-5">
+              <div className="flex flex-wrap items-center justify-between gap-3">
                 <div>
-                  <h2 className="text-2xl font-extrabold tracking-tight">
-                    {authMode === 'signup' ? 'Create Farmer Account' : 'Welcome Back'}
+                  <h2 className="text-2xl font-black tracking-tight">
+                    {authMode === 'signup' ? 'Create Farmer Account' : 'Sign In to SoilSense'}
                   </h2>
                   <p className={`text-xs mt-1 ${isDarkMode ? 'text-slate-400' : 'text-slate-600'}`}>
                     {authMode === 'signup'
-                      ? 'Register with @gmail.com & 10-digit mobile number'
-                      : 'Access your private soil vision & telemetry vault'}
+                      ? 'Start your soil telemetry & crop intelligence vault'
+                      : 'Continue with your Google account or email credentials'}
                   </p>
                 </div>
 
-                <div className={`inline-flex p-1 rounded-xl border ${isDarkMode ? 'bg-slate-950 border-slate-800' : 'bg-slate-100 border-slate-200'}`}>
+                <div
+                  className={`inline-flex p-1 rounded-2xl border ${
+                    isDarkMode ? 'bg-slate-950/90 border-slate-800' : 'bg-slate-100 border-slate-200'
+                  }`}
+                >
                   <button
                     type="button"
                     onClick={() => setAuthMode('login')}
-                    className={`px-3.5 py-1.5 text-xs font-bold rounded-lg transition-all ${authMode === 'login' ? 'bg-emerald-600 text-white shadow-sm' : isDarkMode ? 'text-slate-400 hover:text-emerald-400' : 'text-slate-600 hover:text-slate-900'}`}
+                    className={`px-3.5 py-1.5 text-xs font-bold rounded-xl transition-all ${
+                      authMode === 'login'
+                        ? 'bg-emerald-600 text-white shadow-xs'
+                        : isDarkMode
+                        ? 'text-slate-400 hover:text-white'
+                        : 'text-slate-600 hover:text-slate-900'
+                    }`}
                   >
                     Sign In
                   </button>
                   <button
                     type="button"
                     onClick={() => setAuthMode('signup')}
-                    className={`px-3.5 py-1.5 text-xs font-bold rounded-lg transition-all ${authMode === 'signup' ? 'bg-emerald-600 text-white shadow-sm' : isDarkMode ? 'text-slate-400 hover:text-emerald-400' : 'text-slate-600 hover:text-slate-900'}`}
+                    className={`px-3.5 py-1.5 text-xs font-bold rounded-xl transition-all ${
+                      authMode === 'signup'
+                        ? 'bg-emerald-600 text-white shadow-xs'
+                        : isDarkMode
+                        ? 'text-slate-400 hover:text-white'
+                        : 'text-slate-600 hover:text-slate-900'
+                    }`}
                   >
-                    Register
+                    Sign Up
                   </button>
                 </div>
               </div>
 
-              <form onSubmit={handleAuthSubmit} className="space-y-4">
+              <div className="space-y-3">
+                <GoogleAuthButton
+                  isDarkMode={isDarkMode}
+                  labelMode={authMode}
+                  onSuccess={(user) => setCurrentUser(user)}
+                />
+
+                <div className="relative flex items-center py-1">
+                  <div className={`flex-grow border-t ${isDarkMode ? 'border-slate-800' : 'border-slate-200'}`} />
+                  <span className={`px-3 text-[10px] font-bold uppercase tracking-widest ${isDarkMode ? 'text-slate-500' : 'text-slate-400'}`}>
+                    or use email
+                  </span>
+                  <div className={`flex-grow border-t ${isDarkMode ? 'border-slate-800' : 'border-slate-200'}`} />
+                </div>
+              </div>
+
+              <form onSubmit={handleAuthSubmit} className="space-y-3.5">
                 {authMode === 'signup' && (
                   <>
                     <div className="space-y-1">
-                      <label className={`block text-[11px] font-bold uppercase tracking-wider ${isDarkMode ? 'text-slate-300' : 'text-slate-700'}`}>Full Name</label>
+                      <label className={`block text-[11px] font-bold uppercase tracking-wider ${isDarkMode ? 'text-slate-300' : 'text-slate-700'}`}>
+                        Full Name
+                      </label>
                       <input
                         type="text"
                         value={authName}
                         onChange={(e) => setAuthName(e.target.value)}
-                        className={`w-full border rounded-xl px-4 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500 transition ${isDarkMode ? 'bg-slate-950/90 border-slate-800 text-white' : 'bg-slate-50 border-slate-300 text-slate-900'}`}
+                        className={`w-full border rounded-xl px-4 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500 transition ${
+                          isDarkMode
+                            ? 'bg-slate-950/90 border-slate-800 text-white placeholder:text-slate-600'
+                            : 'bg-slate-50 border-slate-300 text-slate-900 placeholder:text-slate-400'
+                        }`}
                         placeholder="e.g. Manasa M B"
                         required
                       />
                     </div>
 
-                    <div className="grid grid-cols-2 gap-3">
+                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                       <div className="space-y-1">
                         <label className={`block text-[11px] font-bold uppercase tracking-wider ${isDarkMode ? 'text-slate-300' : 'text-slate-700'}`}>
                           Phone <span className={`${isDarkMode ? 'text-emerald-400' : 'text-emerald-700'} normal-case font-normal`}>(10 digits)</span>
@@ -863,28 +950,45 @@ export default function Dashboard() {
                             const val = e.target.value.replace(/\D/g, '');
                             if (val.length <= 10) setAuthPhone(val);
                           }}
-                          className={`w-full border rounded-xl px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500 transition ${isDarkMode ? 'bg-slate-950/90 border-slate-800 text-white' : 'bg-slate-50 border-slate-300 text-slate-900'}`}
+                          className={`w-full border rounded-xl px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500 transition ${
+                            isDarkMode
+                              ? 'bg-slate-950/90 border-slate-800 text-white placeholder:text-slate-600'
+                              : 'bg-slate-50 border-slate-300 text-slate-900 placeholder:text-slate-400'
+                          }`}
                           placeholder="9876543210"
                         />
                       </div>
+
                       <div className="space-y-1">
-                        <label className={`block text-[11px] font-bold uppercase tracking-wider ${isDarkMode ? 'text-slate-300' : 'text-slate-700'}`}>District / Location</label>
+                        <label className={`block text-[11px] font-bold uppercase tracking-wider ${isDarkMode ? 'text-slate-300' : 'text-slate-700'}`}>
+                          District / Location
+                        </label>
                         <input
                           type="text"
                           value={authLocation}
                           onChange={(e) => setAuthLocation(e.target.value)}
-                          className={`w-full border rounded-xl px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500 transition ${isDarkMode ? 'bg-slate-950/90 border-slate-800 text-white' : 'bg-slate-50 border-slate-300 text-slate-900'}`}
+                          className={`w-full border rounded-xl px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500 transition ${
+                            isDarkMode
+                              ? 'bg-slate-950/90 border-slate-800 text-white placeholder:text-slate-600'
+                              : 'bg-slate-50 border-slate-300 text-slate-900 placeholder:text-slate-400'
+                          }`}
                           placeholder="e.g. Tumkur"
                         />
                       </div>
                     </div>
 
                     <div className="space-y-1">
-                      <label className={`block text-[11px] font-bold uppercase tracking-wider ${isDarkMode ? 'text-slate-300' : 'text-slate-700'}`}>Primary Farming Focus</label>
+                      <label className={`block text-[11px] font-bold uppercase tracking-wider ${isDarkMode ? 'text-slate-300' : 'text-slate-700'}`}>
+                        Primary Farming Focus
+                      </label>
                       <select
                         value={authFarmType}
                         onChange={(e) => setAuthFarmType(e.target.value)}
-                        className={`w-full border rounded-xl px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500 transition ${isDarkMode ? 'bg-slate-950/90 border-slate-800 text-white' : 'bg-slate-50 border-slate-300 text-slate-900'}`}
+                        className={`w-full border rounded-xl px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500 transition ${
+                          isDarkMode
+                            ? 'bg-slate-950/90 border-slate-800 text-white'
+                            : 'bg-slate-50 border-slate-300 text-slate-900'
+                        }`}
                       >
                         <option value="Staple Grains">Staple Grains & Millets</option>
                         <option value="Horticulture">Horticulture & Vegetables</option>
@@ -897,14 +1001,18 @@ export default function Dashboard() {
 
                 <div className="space-y-1">
                   <label className={`block text-[11px] font-bold uppercase tracking-wider ${isDarkMode ? 'text-slate-300' : 'text-slate-700'}`}>
-                    Gmail Address <span className={`${isDarkMode ? 'text-emerald-400' : 'text-emerald-700'} normal-case font-normal`}>(@gmail.com verified)</span>
+                    Gmail Address
                   </label>
                   <input
                     type="email"
                     value={authEmail}
                     onChange={(e) => setAuthEmail(e.target.value)}
                     pattern="^[a-zA-Z0-9._%+\-]+@gmail\.com$"
-                    className={`w-full border rounded-xl px-4 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500 transition ${isDarkMode ? 'bg-slate-950/90 border-slate-800 text-white' : 'bg-slate-50 border-slate-300 text-slate-900'}`}
+                    className={`w-full border rounded-xl px-4 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500 transition ${
+                      isDarkMode
+                        ? 'bg-slate-950/90 border-slate-800 text-white placeholder:text-slate-600'
+                        : 'bg-slate-50 border-slate-300 text-slate-900 placeholder:text-slate-400'
+                    }`}
                     placeholder="yourname@gmail.com"
                     required
                   />
@@ -920,7 +1028,11 @@ export default function Dashboard() {
                       value={authPassword}
                       onChange={(e) => setAuthPassword(e.target.value)}
                       minLength={8}
-                      className={`w-full border rounded-xl px-4 py-2.5 pr-12 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500 transition ${isDarkMode ? 'bg-slate-950/90 border-slate-800 text-white' : 'bg-slate-50 border-slate-300 text-slate-900'}`}
+                      className={`w-full border rounded-xl px-4 py-2.5 pr-12 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500 transition ${
+                        isDarkMode
+                          ? 'bg-slate-950/90 border-slate-800 text-white placeholder:text-slate-600'
+                          : 'bg-slate-50 border-slate-300 text-slate-900 placeholder:text-slate-400'
+                      }`}
                       placeholder="••••••••"
                       required
                     />
@@ -936,13 +1048,19 @@ export default function Dashboard() {
 
                 {authMode === 'signup' && (
                   <div className="space-y-1">
-                    <label className={`block text-[11px] font-bold uppercase tracking-wider ${isDarkMode ? 'text-slate-300' : 'text-slate-700'}`}>Confirm Password</label>
+                    <label className={`block text-[11px] font-bold uppercase tracking-wider ${isDarkMode ? 'text-slate-300' : 'text-slate-700'}`}>
+                      Confirm Password
+                    </label>
                     <div className="relative">
                       <input
                         type={showConfirmPassword ? 'text' : 'password'}
                         value={authConfirmPassword}
                         onChange={(e) => setAuthConfirmPassword(e.target.value)}
-                        className={`w-full border rounded-xl px-4 py-2.5 pr-12 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500 transition ${isDarkMode ? 'bg-slate-950/90 border-slate-800 text-white' : 'bg-slate-50 border-slate-300 text-slate-900'}`}
+                        className={`w-full border rounded-xl px-4 py-2.5 pr-12 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500 transition ${
+                          isDarkMode
+                            ? 'bg-slate-950/90 border-slate-800 text-white placeholder:text-slate-600'
+                            : 'bg-slate-50 border-slate-300 text-slate-900 placeholder:text-slate-400'
+                        }`}
                         placeholder="••••••••"
                         required
                       />
@@ -960,9 +1078,13 @@ export default function Dashboard() {
                 <button
                   type="submit"
                   disabled={authLoading}
-                  className="w-full py-3.5 bg-gradient-to-r from-emerald-600 via-emerald-500 to-teal-600 hover:brightness-110 transition-all font-bold rounded-xl text-white shadow-md shadow-emerald-600/20 disabled:opacity-50 text-sm tracking-wide"
+                  className="w-full py-3.5 bg-gradient-to-r from-emerald-600 via-emerald-500 to-teal-600 hover:brightness-110 transition-all font-extrabold rounded-xl text-white shadow-md shadow-emerald-600/25 disabled:opacity-50 text-sm tracking-wide cursor-pointer"
                 >
-                  {authLoading ? 'Authenticating...' : (authMode === 'signup' ? 'Launch Isolated Workspace →' : 'Enter Command Center →')}
+                  {authLoading
+                    ? 'Authenticating...'
+                    : authMode === 'signup'
+                    ? 'Create Account →'
+                    : 'Sign In →'}
                 </button>
               </form>
             </div>
