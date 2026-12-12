@@ -9,46 +9,58 @@ const SOIL_ADVISORY_DB = {
   'black soil': {
     characteristics: 'High clay content with exceptional moisture retention; swells when wet and cracks when dry.',
     characteristicsKn: 'ಹೆಚ್ಚಿನ ಜೇಡಿಮಣ್ಣಿನ ಅಂಶ ಮತ್ತು ಉತ್ತಮ ತೇವಾಂಶ ಹಿಡಿದಿಡುವ ಸಾಮರ್ಥ್ಯ ಹೊಂದಿದೆ; ತೇವವಾದಾಗ ಉಬ್ಬುತ್ತದೆ ಮತ್ತು ಒಣಗಿದಾಗ ಬಿರುಕು ಬಿಡುತ್ತದೆ.',
+    characteristicsHi: 'उच्च चिकनी मिट्टी (क्ले) और बेहतरीन नमी बनाए रखने की क्षमता; गीली होने पर फूलती है और सूखने पर दरारें पड़ती हैं।',
     primaryCrops: ['Cotton', 'Soybean', 'Sorghum (Jowar)'],
     milletsAndGrains: ['Ragi (Finger Millet)', 'Maize', 'Bengal Gram (Chickpea)'],
     floricultureAndHorticulture: ['Marigold', 'Chrysanthemum', 'Chilli & Onion'],
     irrigationTip: 'Avoid over-watering; black cotton soil holds moisture deep in the root zone.',
     irrigationTipKn: 'ಅತಿಯಾದ ನೀರಾವರಿ ತಪ್ಪಿಸಿ; ಕಪ್ಪು ಮಣ್ಣು ಬೇರಿನ ಆಳದಲ್ಲಿ ತೇವಾಂಶವನ್ನು ಹಿಡಿದಿಟ್ಟುಕೊಳ್ಳುತ್ತದೆ.',
+    irrigationTipHi: 'अधिक सिंचाई से बचें; काली मिट्टी जड़ों के पास गहराई तक नमी बनाए रखती है।',
     conditioningTip: 'Add well-decomposed farmyard manure (FYM) or gypsum if drainage slows down.',
     conditioningTipKn: 'ನೀರು ಬಸಿದು ಹೋಗುವಿಕೆ ನಿಧಾನವಾದರೆ ಚೆನ್ನಾಗಿ ಕೊಳೆತ ಕೊಟ್ಟಿಗೆ ಗೊಬ್ಬರ ಅಥವಾ ಜಿಪ್ಸಮ್ ಸೇರಿಸಿ.',
+    conditioningTipHi: 'जल निकासी धीमी होने पर अच्छी तरह सड़ी गोबर की खाद (FYM) या जिप्सम मिलाएं।',
   },
   'red soil': {
     characteristics: 'Porous, iron-rich, well-drained soil that warms quickly and responds well to organic enrichment.',
     characteristicsKn: 'ರಂಧ್ರಯುಕ್ತ, ಕಬ್ಬಿಣಾಂಶ ಸಮೃದ್ಧ ಮತ್ತು ಉತ್ತಮ ಬಸಿದು ಹೋಗುವಿಕೆ ಇರುವ ಮಣ್ಣು; ಸಾವಯವ ಗೊಬ್ಬರಕ್ಕೆ ಉತ್ತಮವಾಗಿ ಸ್ಪಂದಿಸುತ್ತದೆ.',
+    characteristicsHi: 'छिद्रयुक्त, लौह तत्व से भरपूर और अच्छी जल निकासी वाली मिट्टी; जैविक खाद पर तेज़ी से अच्छा परिणाम देती है।',
     primaryCrops: ['Groundnut', 'Ragi (Finger Millet)', 'Pigeon Pea (Tur)'],
     milletsAndGrains: ['Foxtail Millet', 'Bajra (Pearl Millet)', 'Maize'],
     floricultureAndHorticulture: ['Jasmine', 'Crossandra (Kanakambara)', 'Tomato & Brinjal'],
     irrigationTip: 'Requires frequent, light irrigation due to faster water percolation.',
     irrigationTipKn: 'ನೀರು ಬೇಗ ಇಂಗುವುದರಿಂದ ಆಗಾಗ ಹಗುರವಾದ ನೀರಾವರಿ ಅಗತ್ಯವಿದೆ.',
+    irrigationTipHi: 'पानी जल्दी सोखने के कारण कम मात्रा में लेकिन नियमित सिंचाई करें।',
     conditioningTip: 'Incorporate compost, green manure, and bio-fertilizers to boost organic carbon.',
     conditioningTipKn: 'ಸಾವಯವ ಇಂಗಾಲ ಹೆಚ್ಚಿಸಲು ಕಾಂಪೋಸ್ಟ್, ಹಸಿರೆಲೆ ಗೊಬ್ಬರ ಮತ್ತು ಜೈವಿಕ ಗೊಬ್ಬರ ಬಳಸಿ.',
+    conditioningTipHi: 'जैविक कार्बन बढ़ाने के लिए कम्पोस्ट, हरी खाद और बायो-फर्टिलाइज़र मिलाएं।',
   },
   'alluvial soil': {
     characteristics: 'Fertile, loamy river-deposited soil rich in potash and lime with balanced drainage.',
     characteristicsKn: 'ಪೊಟ್ಯಾಷ್ ಮತ್ತು ಸುಣ್ಣ ಸಮೃದ್ಧವಾಗಿರುವ ಫಲವತ್ತಾದ ಮೆಕ್ಕಲು ಗೋಡು ಮಣ್ಣು; ಸಮತೋಲಿತ ಬಸಿದು ಹೋಗುವಿಕೆ ಹೊಂದಿದೆ.',
+    characteristicsHi: 'नदियों द्वारा लाई गई उपजाऊ दोमट मिट्टी, जिसमें पोटाश और चूना प्रचुर मात्रा में तथा संतुलित जल निकासी होती है।',
     primaryCrops: ['Paddy (Rice)', 'Sugarcane', 'Wheat'],
     milletsAndGrains: ['Maize', 'Barley', 'Pulses (Green Gram / Black Gram)'],
     floricultureAndHorticulture: ['Rose', 'Tuberose', 'Banana & Leafy Vegetables'],
     irrigationTip: 'Supports both canal/flood irrigation and drip scheduling depending on crop stage.',
     irrigationTipKn: 'ಬೆಳೆಯ ಹಂತಕ್ಕೆ ಅನುಗುಣವಾಗಿ ಕಾಲುವೆ ನೀರಾವರಿ ಅಥವಾ ಹನಿ ನೀರಾವರಿ ಬಳಸಬಹುದು.',
+    irrigationTipHi: 'फ़सल की अवस्था के अनुसार नहर या ड्रिप सिंचाई दोनों का उपयोग किया जा सकता है।',
     conditioningTip: 'Maintain balanced Nitrogen supplementation as alluvial beds crop intensively.',
     conditioningTipKn: 'ಸಮತೋಲಿತ ಸಾರಜನಕ ಪೂರೈಕೆ ಮತ್ತು ಸಾವಯವ ಗೊಬ್ಬರ ನಿರ್ವಹಣೆ ಮಾಡಿ.',
+    conditioningTipHi: 'लगातार फ़सल चक्र के लिए संतुलित नाइट्रोजन और जैविक खाद बनाए रखें।',
   },
   'laterite soil': {
     characteristics: 'Slightly acidic, iron- and aluminum-rich soil suited for plantation and hardy crops.',
     characteristicsKn: 'ಸ್ವಲ್ಪ ಆಮ್ಲೀಯವಾಗಿದ್ದು, ತೋಟಗಾರಿಕೆ ಮತ್ತು ಗಟ್ಟಿಮುಟ್ಟಾದ ಬೆಳೆಗಳಿಗೆ ಸೂಕ್ತವಾದ ಜಂಬಿಟ್ಟಿಗೆ ಮಣ್ಣು.',
+    characteristicsHi: 'हल्की अम्लीय, लौह व एल्यूमिनियम युक्त मिट्टी जो बागवानी और मज़बूत फ़सलों के लिए उपयुक्त है।',
     primaryCrops: ['Cashew', 'Arecanut', 'Coffee / Pepper'],
     milletsAndGrains: ['Ragi', 'Horse Gram', 'Upland Paddy'],
     floricultureAndHorticulture: ['Anthurium', 'Orchids', 'Pineapple & Ginger'],
     irrigationTip: 'Mulch heavily during dry spells to prevent surface crusting.',
     irrigationTipKn: 'ಒಣ ಹವಾಮಾನದಲ್ಲಿ ಮೇಲ್ಮೈ ಗಟ್ಟಿಯಾಗದಂತೆ ಹೊದಿಕೆ (ಮಲ್ಚಿಂಗ್) ಹಾಕಿ.',
+    irrigationTipHi: 'सूखे दिनों में सतह को सख्त होने से बचाने के लिए अच्छी मल्चिंग करें।',
     conditioningTip: 'Apply agricultural lime if pH drops below 5.5, along with organic compost.',
     conditioningTipKn: 'pH 5.5 ಕ್ಕಿಂತ ಕಡಿಮೆಯಾದರೆ ಕೃಷಿ ಸುಣ್ಣ ಮತ್ತು ಸಾವಯವ ಕಾಂಪೋಸ್ಟ್ ಬಳಸಿ.',
+    conditioningTipHi: 'pH 5.5 से कम होने पर कृषि चूना और जैविक कम्पोस्ट का उपयोग करें।',
   },
 };
 
@@ -193,6 +205,54 @@ const KN_TERM_MAP = {
   'potassium deficient': 'ಪೊಟ್ಯಾಷಿಯಂ ಕೊರತೆ',
 };
 
+const HI_TERM_MAP = {
+  'black / alluvial clay soil': 'काली और जलोढ़ चिकनी मिट्टी',
+  'black / alluvial clay': 'काली और जलोढ़ चिकनी मिट्टी',
+  'red laterite soil': 'लाल लैटेराइट मिट्टी',
+  'black soil': 'काली मिट्टी',
+  'red soil': 'लाल मिट्टी',
+  'sandy soil': 'बलुई मिट्टी',
+  'loamy soil': 'दोमट मिट्टी',
+  'alluvial soil': 'जलोढ़ मिट्टी',
+  'laterite soil': 'लैटेराइट मिट्टी',
+  'cotton': 'कपास',
+  'soybean': 'सोयाबीन',
+  'sorghum (jowar)': 'ज्वार',
+  'jowar': 'ज्वार',
+  'sugarcane': 'गन्ना',
+  'ragi (finger millet)': 'रागी',
+  'ragi': 'रागी',
+  'groundnut': 'मूंगफली',
+  'maize': 'मक्का',
+  'pigeon pea (tur)': 'अरहर',
+  'pearl millet (bajra)': 'बाजरा',
+  'foxtail millet': 'कंगनी',
+  'bengal gram (chickpea)': 'चना',
+  'chickpea': 'चना',
+  'green gram': 'मूंग',
+  'black gram': 'उड़द',
+  'paddy (rice)': 'धान',
+  'wheat': 'गेहूं',
+  'barley': 'जौ',
+  'marigold': 'गेंदा',
+  'chrysanthemum': 'गुलदाउदी',
+  'jasmine': 'चमेली',
+  'crossandra (kanakambara)': 'कनकाम्बरा',
+  'rose': 'गुलाब',
+  'tuberose': 'रजनीगंधा',
+  'tomato & brinjal': 'टमाटर और बैंगन',
+  'chilli & onion': 'मिर्च और प्याज',
+  'seasonal vegetables': 'मौसमी सब्ज़ियां',
+  'vegetables (tomato / okra)': 'सब्ज़ियां',
+  'pulses (green gram / black gram)': 'दालें',
+  'pulses': 'दालें',
+  'sunflower': 'सूरजमुखी',
+  'balanced': 'संतुलित',
+  'nitrogen deficient': 'नाइट्रोजन की कमी',
+  'phosphorus deficient': 'फॉस्फोरस की कमी',
+  'potassium deficient': 'पोटाशियम की कमी',
+};
+
 function translateCropToKannada(cropName) {
   const raw = String(cropName || '').trim();
   if (!raw) return '';
@@ -216,6 +276,29 @@ function translateCropToKannada(cropName) {
   return out || raw;
 }
 
+function translateCropToHindi(cropName) {
+  const raw = String(cropName || '').trim();
+  if (!raw) return '';
+  const lower = raw.toLowerCase();
+  if (HI_TERM_MAP[lower]) return HI_TERM_MAP[lower];
+
+  let out = raw;
+  Object.entries(HI_TERM_MAP).forEach(([enKey, hiVal]) => {
+    const escaped = enKey.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    out = out.replace(new RegExp(escaped, 'gi'), hiVal);
+  });
+
+  out = out
+    .replace(/\([^)]*\)/g, '')
+    .replace(/[A-Za-z]+/g, '')
+    .replace(/\s*&\s*/g, ' और ')
+    .replace(/\s+/g, ' ')
+    .replace(/^\s*और\s*|\s*और\s*$/g, '')
+    .trim();
+
+  return out || raw;
+}
+
 function toPureKannada(text, fallback = 'ಸಮತೋಲಿತ') {
   const raw = String(text || '').trim();
   if (!raw) return fallback;
@@ -226,6 +309,22 @@ function toPureKannada(text, fallback = 'ಸಮತೋಲಿತ') {
   Object.entries(KN_TERM_MAP).forEach(([enKey, knVal]) => {
     const escaped = enKey.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
     out = out.replace(new RegExp(escaped, 'gi'), knVal);
+  });
+
+  out = out.replace(/[A-Za-z0-9()/%+\-.,:;]+/g, ' ').replace(/\s+/g, ' ').trim();
+  return out || fallback;
+}
+
+function toPureHindi(text, fallback = 'संतुलित') {
+  const raw = String(text || '').trim();
+  if (!raw) return fallback;
+  const lower = raw.toLowerCase();
+  if (HI_TERM_MAP[lower]) return HI_TERM_MAP[lower];
+
+  let out = raw;
+  Object.entries(HI_TERM_MAP).forEach(([enKey, hiVal]) => {
+    const escaped = enKey.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    out = out.replace(new RegExp(escaped, 'gi'), hiVal);
   });
 
   out = out.replace(/[A-Za-z0-9()/%+\-.,:;]+/g, ' ').replace(/\s+/g, ' ').trim();
@@ -279,19 +378,28 @@ function getSoilAdvisory(
     : {
         characteristics: 'Balanced mineral profile detected by hybrid vision & telemetry analysis.',
         characteristicsKn: 'ಹೈಬ್ರಿಡ್ ದೃಷ್ಟಿ ಮತ್ತು ಟೆಲಿಮೆಟ್ರಿ ವಿಶ್ಲೇಷಣೆಯಿಂದ ಸಮತೋಲಿತ ಖನಿಜ ಮಣ್ಣು ಪತ್ತೆಯಾಗಿದೆ.',
+        characteristicsHi: 'हाइब्रिड विज़न और टेलीमेट्री विश्लेषण से संतुलित खनिज मिट्टी पाई गई है।',
         primaryCrops: ['Ragi (Finger Millet)', 'Maize', 'Pulses'],
         milletsAndGrains: ['Jowar', 'Foxtail Millet', 'Green Gram'],
         floricultureAndHorticulture: ['Marigold', 'Jasmine', 'Seasonal Vegetables'],
         irrigationTip: 'Schedule moderate irrigation based on topsoil moisture checks.',
         irrigationTipKn: 'ಮೇಲ್ಮಣ್ಣಿನ ತೇವಾಂಶ ಪರೀಕ್ಷಿಸಿ ಮಿತವಾಗಿ ನೀರಾವರಿ ಮಾಡಿ.',
+        irrigationTipHi: 'ऊपरी मिट्टी की नमी जांचकर संतुलित सिंचाई करें।',
         conditioningTip: 'Apply organic compost prior to sowing to stabilize microbial activity.',
         conditioningTipKn: 'ಬಿತ್ತನೆಗೆ ಮೊದಲು ಸಾವಯವ ಕಾಂಪೋಸ್ಟ್ ಬಳಸಿ.',
+        conditioningTipHi: 'बुवाई से पहले जैविक कम्पोस्ट का उपयोग करें।',
       };
 
   const seenCrops = new Set();
   const dedup = (list) =>
     list
-      .map((item) => (lang === 'kn' ? translateCropToKannada(item) : String(item).trim()))
+      .map((item) =>
+        lang === 'kn'
+          ? translateCropToKannada(item)
+          : lang === 'hi'
+          ? translateCropToHindi(item)
+          : String(item).trim()
+      )
       .filter((item) => {
         if (!item) return false;
         const norm = item.toLowerCase().replace(/\(.*?\)/g, '').trim();
@@ -324,6 +432,18 @@ function getSoilAdvisory(
       if (!isNaN(pNum) && pNum < 20) interventions.push(`ರಂಜಕ (P) ಕಡಿಮೆ ಇದೆ (${pNum}): DAP ಅಥವಾ ರಾಕ್ ಫಾಸ್ಫೇಟ್ ಬಳಸಿ.`);
       if (!isNaN(kNum) && kNum < 20) interventions.push(`ಪೊಟ್ಯಾಷಿಯಂ (K) ಕಡಿಮೆ ಇದೆ (${kNum}): MOP ಅಥವಾ ಸಾವಯವ ಗೊಬ್ಬರ ಬಳಸಿ.`);
     }
+  } else if (lang === 'hi') {
+    if (llmText && /[\u0900-\u097F]/.test(String(llmText))) {
+      interventions.push(String(llmText).trim());
+    } else {
+      if (!isNaN(phNum)) {
+        if (phNum < 6.0) interventions.push(`मिट्टी का pH अम्लीय है (${phNum}): कृषि चूना मिलाएं।`);
+        else if (phNum > 7.8) interventions.push(`मिट्टी का pH क्षारीय है (${phNum}): जिप्सम और जैविक खाद मिलाएं।`);
+      }
+      if (!isNaN(nNum) && nNum < 30) interventions.push(`नाइट्रोजन (N) कम है (${nNum}): यूरिया या वर्मीकम्पोस्ट दें।`);
+      if (!isNaN(pNum) && pNum < 20) interventions.push(`फॉस्फोरस (P) कम है (${pNum}): DAP या रॉक फॉस्फेट दें।`);
+      if (!isNaN(kNum) && kNum < 20) interventions.push(`पोटाशियम (K) कम है (${kNum}): MOP या जैविक खाद दें।`);
+    }
   } else if (llmText && String(llmText).trim()) {
     interventions.push(String(llmText).trim());
   } else {
@@ -341,9 +461,12 @@ function getSoilAdvisory(
 
   return {
     ...base,
-    displayCharacteristics: lang === 'kn' ? base.characteristicsKn : base.characteristics,
-    displayIrrigationTip: lang === 'kn' ? base.irrigationTipKn : base.irrigationTip,
-    displayConditioningTip: lang === 'kn' ? base.conditioningTipKn : base.conditioningTip,
+    displayCharacteristics:
+      lang === 'kn' ? base.characteristicsKn : lang === 'hi' ? base.characteristicsHi : base.characteristics,
+    displayIrrigationTip:
+      lang === 'kn' ? base.irrigationTipKn : lang === 'hi' ? base.irrigationTipHi : base.irrigationTip,
+    displayConditioningTip:
+      lang === 'kn' ? base.conditioningTipKn : lang === 'hi' ? base.conditioningTipHi : base.conditioningTip,
     primaryCrops,
     milletsAndGrains,
     floricultureAndHorticulture,
@@ -354,6 +477,8 @@ function getSoilAdvisory(
         : [
             lang === 'kn'
               ? 'ಹೆಚ್ಚುವರಿ ರಾಸಾಯನಿಕ ತಿದ್ದುಪಡಿ ಅಗತ್ಯವಿಲ್ಲ — NPK ಮತ್ತು pH ಸಮತೋಲಿತವಾಗಿದೆ.'
+              : lang === 'hi'
+              ? 'अतिरिक्त रासायनिक सुधार की आवश्यकता नहीं — NPK और pH संतुलित हैं।'
               : 'No heavy chemical correction needed — NPK and pH are within healthy sowing range.',
           ],
   };
@@ -379,11 +504,14 @@ function buildVoiceAdvisoryScript(record, advisory, voiceLang, langCode = 'en') 
     if (llm?.voice_script && /[\u0900-\u097F]/.test(llm.voice_script)) {
       return llm.voice_script;
     }
-    const soilType = llm?.localized_soil_type || record?.soil_type || 'मिट्टी';
-    const crop = llm?.localized_crops || record?.recommended_crop || advisory?.primaryCrops?.[0] || 'रागी';
-    const deficiency = llm?.localized_deficiency || record?.deficiency_status || 'संतुलित';
-    const tip = llm?.advisory_text || advisory?.interventions?.[0] || '';
-    return `मिट्टी का प्रकार: ${soilType}। पोषक स्थिति: ${deficiency}। सुझावित फसल: ${crop}। ${tip}`;
+    const hiSoil = toPureHindi(llm?.localized_soil_type || record?.soil_type, 'मिट्टी');
+    const hiDef = toPureHindi(llm?.localized_deficiency || record?.deficiency_status, 'संतुलित');
+    const hiCrop = toPureHindi(
+      llm?.localized_crops || record?.recommended_crop || advisory?.primaryCrops?.[0],
+      'रागी'
+    );
+    const hiAdvice = toPureHindi(llm?.advisory_text || advisory?.interventions?.[0], 'जैविक खाद का उपयोग करें');
+    return `मिट्टी का प्रकार ${hiSoil}। पोषक स्थिति ${hiDef}। सुझावित फसल ${hiCrop}। सलाह: ${hiAdvice}।`;
   }
 
   const soilType = record?.soil_type || 'Soil';
@@ -754,129 +882,163 @@ export default function Dashboard() {
     return (
       <div
         className={`min-h-screen relative overflow-hidden flex items-center justify-center p-4 md:p-8 transition-colors duration-300 ${
-          isDarkMode ? 'bg-[#060c0a] text-white' : 'bg-[#eef5f1] text-slate-900'
+          isDarkMode ? 'bg-[#050b09] text-white' : 'bg-[#edf5f0] text-slate-900'
         }`}
       >
-        {isDarkMode && (
-          <>
-            <div className="pointer-events-none absolute -top-28 -left-28 w-96 h-96 rounded-full bg-emerald-500/20 blur-[130px]" />
-            <div className="pointer-events-none absolute -bottom-32 -right-24 w-[28rem] h-[28rem] rounded-full bg-teal-400/15 blur-[140px]" />
-          </>
-        )}
+        {/* Ambient Aurora Glow */}
+        <div
+          className={`pointer-events-none absolute -top-32 -left-24 w-[28rem] h-[28rem] rounded-full blur-[140px] ${
+            isDarkMode ? 'bg-emerald-500/20' : 'bg-emerald-300/45'
+          }`}
+        />
+        <div
+          className={`pointer-events-none absolute -bottom-32 -right-24 w-[30rem] h-[30rem] rounded-full blur-[150px] ${
+            isDarkMode ? 'bg-lime-400/15' : 'bg-amber-200/50'
+          }`}
+        />
 
         <div
-          className={`relative z-10 max-w-5xl w-full grid grid-cols-1 lg:grid-cols-12 rounded-[2.25rem] border overflow-hidden transition-all ${
+          className={`relative z-10 max-w-5xl w-full grid grid-cols-1 lg:grid-cols-12 rounded-[2.5rem] border overflow-hidden transition-all ${
             isDarkMode
-              ? 'bg-slate-900/85 border-emerald-500/20 shadow-2xl shadow-black/70 backdrop-blur-2xl'
-              : 'bg-white border-slate-200/90 shadow-xl shadow-slate-200/70'
+              ? 'bg-slate-900/80 border-emerald-400/20 shadow-[0_25px_90px_-15px_rgba(0,0,0,0.85)] backdrop-blur-2xl'
+              : 'bg-white/95 border-emerald-900/10 shadow-[0_24px_70px_-20px_rgba(16,82,52,0.18)] backdrop-blur-xl'
           }`}
         >
-          {/* Left Brand & Soil Spectrum Panel */}
+          {/* Left Feel-Good Field Showcase */}
           <div
             className={`lg:col-span-5 p-8 md:p-10 flex flex-col justify-between relative overflow-hidden ${
               isDarkMode
-                ? 'bg-gradient-to-br from-emerald-950/90 via-[#0a1d17] to-slate-950 text-white'
-                : 'bg-gradient-to-br from-emerald-50 via-teal-50/70 to-white border-b lg:border-b-0 lg:border-r border-emerald-100 text-slate-900'
+                ? 'bg-gradient-to-br from-emerald-950 via-[#092118] to-[#050d0a] text-white'
+                : 'bg-gradient-to-br from-[#e4f3ea] via-[#f1f8f3] to-[#fbf7eb] border-b lg:border-b-0 lg:border-r border-emerald-900/10 text-slate-900'
             }`}
           >
             <div className="space-y-6 relative z-10">
-              <div
-                className={`inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border text-[11px] font-bold tracking-wider uppercase ${
-                  isDarkMode
-                    ? 'bg-emerald-400/15 border-emerald-400/30 text-emerald-300'
-                    : 'bg-emerald-100/80 border-emerald-200 text-emerald-800'
-                }`}
-              >
-                <span className={`w-2 h-2 rounded-full ${isDarkMode ? 'bg-emerald-400 animate-pulse' : 'bg-emerald-600'}`} />
-                <span>Vision • SHAP • Gemini AI</span>
+              <div className="flex items-center justify-between gap-2">
+                <span
+                  className={`inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border text-[11px] font-bold tracking-wider uppercase ${
+                    isDarkMode
+                      ? 'bg-emerald-400/15 border-emerald-400/30 text-emerald-300'
+                      : 'bg-white/90 border-emerald-700/15 text-emerald-800 shadow-2xs'
+                  }`}
+                >
+                  <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
+                  <span>Smart Agritech Studio</span>
+                </span>
+                <span
+                  className={`text-[11px] font-semibold px-2.5 py-1 rounded-full ${
+                    isDarkMode ? 'bg-white/10 text-emerald-200' : 'bg-emerald-900/5 text-emerald-900'
+                  }`}
+                >
+                  🌾 Karnataka Ready
+                </span>
               </div>
 
               <div className="space-y-3">
                 <div
-                  className={`w-14 h-14 rounded-2xl border flex items-center justify-center text-2xl ${
+                  className={`w-16 h-16 rounded-3xl border flex items-center justify-center text-3xl transition-transform duration-300 hover:scale-105 ${
                     isDarkMode
-                      ? 'bg-emerald-500/15 border-emerald-400/35 shadow-lg shadow-emerald-950/60'
+                      ? 'bg-gradient-to-br from-emerald-500/25 to-lime-400/10 border-emerald-400/35 shadow-lg shadow-emerald-950/70'
                       : 'bg-white border-emerald-200 shadow-sm'
                   }`}
                 >
-                  🌱
+                  🌿
                 </div>
-                <h1 className="text-3xl md:text-4xl font-black tracking-tight leading-none">
+                <h1 className="text-3xl md:text-4xl font-black tracking-tight leading-[1.08]">
                   SoilSense <span className={isDarkMode ? 'text-emerald-400' : 'text-emerald-700'}>AI</span>
                 </h1>
                 <p className={`text-sm leading-relaxed ${isDarkMode ? 'text-emerald-100/75' : 'text-slate-600'}`}>
-                  Smart soil classification, NPK & pH diagnostics with SHAP explainability, and localized crop & voice guidance.
+                  Every field tells a story. Snap your soil, read nutrients with SHAP clarity, and get guidance in English, ಕನ್ನಡ, or हिन्दी.
                 </p>
+              </div>
+
+              <div className="grid grid-cols-3 gap-2 pt-1">
+                {[
+                  { icon: '📸', label: 'Soil Vision' },
+                  { icon: '🧪', label: 'NPK + pH' },
+                  { icon: '🗣️', label: 'Voice & AI' },
+                ].map((pill) => (
+                  <div
+                    key={pill.label}
+                    className={`px-3 py-2.5 rounded-2xl border text-center transition ${
+                      isDarkMode
+                        ? 'bg-white/5 border-emerald-400/15 text-emerald-100'
+                        : 'bg-white/85 border-emerald-900/10 text-slate-700 shadow-2xs'
+                    }`}
+                  >
+                    <div className="text-base">{pill.icon}</div>
+                    <div className="text-[10px] font-bold tracking-wide mt-0.5">{pill.label}</div>
+                  </div>
+                ))}
               </div>
             </div>
 
             <div
-              className={`my-8 p-5 rounded-2xl border space-y-3 relative z-10 ${
+              className={`my-7 p-5 rounded-3xl border space-y-3 relative z-10 ${
                 isDarkMode
                   ? 'bg-black/35 border-emerald-400/20 backdrop-blur-md'
-                  : 'bg-white/90 border-emerald-200/80 shadow-xs'
+                  : 'bg-white/95 border-emerald-900/10 shadow-xs'
               }`}
             >
               <div className="flex items-center justify-between text-xs">
                 <span className={`font-bold uppercase tracking-wider ${isDarkMode ? 'text-emerald-300' : 'text-emerald-800'}`}>
-                  Soil pH Spectrum
+                  Healthy Root Zone
                 </span>
-                <span className={`font-mono text-[11px] ${isDarkMode ? 'text-emerald-200/70' : 'text-slate-500'}`}>
-                  0 – 14 Scale
+                <span className={`font-mono text-[11px] font-bold ${isDarkMode ? 'text-teal-300' : 'text-teal-700'}`}>
+                  pH 6.0 – 7.5
                 </span>
               </div>
               <div className="h-2.5 w-full rounded-full bg-gradient-to-r from-rose-500 via-emerald-400 to-indigo-500 relative">
-                <div className="w-4 h-4 rounded-full bg-white border-2 border-emerald-900 shadow-sm absolute -top-0.5 left-[48%]" />
+                <div className="w-4 h-4 rounded-full bg-white border-2 border-emerald-900 shadow-md absolute -top-0.5 left-[48%]" />
               </div>
               <div className={`flex justify-between text-[10px] font-mono ${isDarkMode ? 'text-slate-400' : 'text-slate-500'}`}>
                 <span>Acidic</span>
-                <span>Neutral (~6.5–7.5)</span>
+                <span>Optimal</span>
                 <span>Alkaline</span>
               </div>
             </div>
 
-            <div className={`flex items-center justify-between gap-2 text-xs relative z-10 ${isDarkMode ? 'text-emerald-200/75' : 'text-slate-600'}`}>
-              <span className="font-medium">EN • ಕನ್ನಡ • हिन्दी</span>
+            <div className={`flex items-center justify-between gap-2 text-xs relative z-10 ${isDarkMode ? 'text-emerald-200/80' : 'text-slate-600'}`}>
+              <span className="font-semibold">EN • ಕನ್ನಡ • हिन्दी</span>
               <button
                 type="button"
                 onClick={() => setIsDarkMode(!isDarkMode)}
-                className={`px-3.5 py-1.5 rounded-xl font-bold transition ${
+                className={`px-3.5 py-1.5 rounded-full font-bold transition cursor-pointer ${
                   isDarkMode
-                    ? 'bg-white/10 hover:bg-white/20 text-white border border-white/10'
+                    ? 'bg-white/10 hover:bg-white/20 text-white border border-white/15'
                     : 'bg-white hover:bg-slate-50 text-slate-800 border border-slate-200 shadow-2xs'
                 }`}
               >
-                {isDarkMode ? '☀️ Light Mode' : '🌙 Dark Mode'}
+                {isDarkMode ? '☀️ Light Theme' : '🌙 Dark Theme'}
               </button>
             </div>
           </div>
 
-          {/* Right Auth Form & Google Button */}
+          {/* Right Interactive Sign In / Sign Up Card */}
           <div className="lg:col-span-7 p-8 md:p-10 flex flex-col justify-center">
             <div className="max-w-md w-full mx-auto space-y-5">
               <div className="flex flex-wrap items-center justify-between gap-3">
                 <div>
                   <h2 className="text-2xl font-black tracking-tight">
-                    {authMode === 'signup' ? 'Create Farmer Account' : 'Sign In to SoilSense'}
+                    {authMode === 'signup' ? 'Join SoilSense AI' : 'Welcome Back, Farmer'}
                   </h2>
                   <p className={`text-xs mt-1 ${isDarkMode ? 'text-slate-400' : 'text-slate-600'}`}>
                     {authMode === 'signup'
-                      ? 'Start your soil telemetry & crop intelligence vault'
-                      : 'Continue with your Google account or email credentials'}
+                      ? 'Create your personal field vault in seconds'
+                      : 'Sign in with Google or your email to view your field records'}
                   </p>
                 </div>
 
                 <div
-                  className={`inline-flex p-1 rounded-2xl border ${
+                  className={`inline-flex p-1 rounded-full border ${
                     isDarkMode ? 'bg-slate-950/90 border-slate-800' : 'bg-slate-100 border-slate-200'
                   }`}
                 >
                   <button
                     type="button"
                     onClick={() => setAuthMode('login')}
-                    className={`px-3.5 py-1.5 text-xs font-bold rounded-xl transition-all ${
+                    className={`px-4 py-1.5 text-xs font-bold rounded-full transition-all cursor-pointer ${
                       authMode === 'login'
-                        ? 'bg-emerald-600 text-white shadow-xs'
+                        ? 'bg-gradient-to-r from-emerald-600 to-teal-600 text-white shadow-xs'
                         : isDarkMode
                         ? 'text-slate-400 hover:text-white'
                         : 'text-slate-600 hover:text-slate-900'
@@ -887,9 +1049,9 @@ export default function Dashboard() {
                   <button
                     type="button"
                     onClick={() => setAuthMode('signup')}
-                    className={`px-3.5 py-1.5 text-xs font-bold rounded-xl transition-all ${
+                    className={`px-4 py-1.5 text-xs font-bold rounded-full transition-all cursor-pointer ${
                       authMode === 'signup'
-                        ? 'bg-emerald-600 text-white shadow-xs'
+                        ? 'bg-gradient-to-r from-emerald-600 to-teal-600 text-white shadow-xs'
                         : isDarkMode
                         ? 'text-slate-400 hover:text-white'
                         : 'text-slate-600 hover:text-slate-900'
@@ -910,7 +1072,7 @@ export default function Dashboard() {
                 <div className="relative flex items-center py-1">
                   <div className={`flex-grow border-t ${isDarkMode ? 'border-slate-800' : 'border-slate-200'}`} />
                   <span className={`px-3 text-[10px] font-bold uppercase tracking-widest ${isDarkMode ? 'text-slate-500' : 'text-slate-400'}`}>
-                    or use email
+                    or continue with email
                   </span>
                   <div className={`flex-grow border-t ${isDarkMode ? 'border-slate-800' : 'border-slate-200'}`} />
                 </div>
@@ -927,7 +1089,7 @@ export default function Dashboard() {
                         type="text"
                         value={authName}
                         onChange={(e) => setAuthName(e.target.value)}
-                        className={`w-full border rounded-xl px-4 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500 transition ${
+                        className={`w-full border rounded-2xl px-4 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500 transition ${
                           isDarkMode
                             ? 'bg-slate-950/90 border-slate-800 text-white placeholder:text-slate-600'
                             : 'bg-slate-50 border-slate-300 text-slate-900 placeholder:text-slate-400'
@@ -950,7 +1112,7 @@ export default function Dashboard() {
                             const val = e.target.value.replace(/\D/g, '');
                             if (val.length <= 10) setAuthPhone(val);
                           }}
-                          className={`w-full border rounded-xl px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500 transition ${
+                          className={`w-full border rounded-2xl px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500 transition ${
                             isDarkMode
                               ? 'bg-slate-950/90 border-slate-800 text-white placeholder:text-slate-600'
                               : 'bg-slate-50 border-slate-300 text-slate-900 placeholder:text-slate-400'
@@ -967,7 +1129,7 @@ export default function Dashboard() {
                           type="text"
                           value={authLocation}
                           onChange={(e) => setAuthLocation(e.target.value)}
-                          className={`w-full border rounded-xl px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500 transition ${
+                          className={`w-full border rounded-2xl px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500 transition ${
                             isDarkMode
                               ? 'bg-slate-950/90 border-slate-800 text-white placeholder:text-slate-600'
                               : 'bg-slate-50 border-slate-300 text-slate-900 placeholder:text-slate-400'
@@ -984,7 +1146,7 @@ export default function Dashboard() {
                       <select
                         value={authFarmType}
                         onChange={(e) => setAuthFarmType(e.target.value)}
-                        className={`w-full border rounded-xl px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500 transition ${
+                        className={`w-full border rounded-2xl px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500 transition ${
                           isDarkMode
                             ? 'bg-slate-950/90 border-slate-800 text-white'
                             : 'bg-slate-50 border-slate-300 text-slate-900'
@@ -1008,7 +1170,7 @@ export default function Dashboard() {
                     value={authEmail}
                     onChange={(e) => setAuthEmail(e.target.value)}
                     pattern="^[a-zA-Z0-9._%+\-]+@gmail\.com$"
-                    className={`w-full border rounded-xl px-4 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500 transition ${
+                    className={`w-full border rounded-2xl px-4 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500 transition ${
                       isDarkMode
                         ? 'bg-slate-950/90 border-slate-800 text-white placeholder:text-slate-600'
                         : 'bg-slate-50 border-slate-300 text-slate-900 placeholder:text-slate-400'
@@ -1028,7 +1190,7 @@ export default function Dashboard() {
                       value={authPassword}
                       onChange={(e) => setAuthPassword(e.target.value)}
                       minLength={8}
-                      className={`w-full border rounded-xl px-4 py-2.5 pr-12 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500 transition ${
+                      className={`w-full border rounded-2xl px-4 py-2.5 pr-12 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500 transition ${
                         isDarkMode
                           ? 'bg-slate-950/90 border-slate-800 text-white placeholder:text-slate-600'
                           : 'bg-slate-50 border-slate-300 text-slate-900 placeholder:text-slate-400'
@@ -1039,7 +1201,7 @@ export default function Dashboard() {
                     <button
                       type="button"
                       onClick={() => setShowPassword(!showPassword)}
-                      className="absolute inset-y-0 right-0 px-3.5 flex items-center text-slate-400 hover:text-emerald-500 transition"
+                      className="absolute inset-y-0 right-0 px-3.5 flex items-center text-slate-400 hover:text-emerald-500 transition cursor-pointer"
                     >
                       {showPassword ? '🙈' : '👁️'}
                     </button>
@@ -1056,7 +1218,7 @@ export default function Dashboard() {
                         type={showConfirmPassword ? 'text' : 'password'}
                         value={authConfirmPassword}
                         onChange={(e) => setAuthConfirmPassword(e.target.value)}
-                        className={`w-full border rounded-xl px-4 py-2.5 pr-12 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500 transition ${
+                        className={`w-full border rounded-2xl px-4 py-2.5 pr-12 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500 transition ${
                           isDarkMode
                             ? 'bg-slate-950/90 border-slate-800 text-white placeholder:text-slate-600'
                             : 'bg-slate-50 border-slate-300 text-slate-900 placeholder:text-slate-400'
@@ -1067,7 +1229,7 @@ export default function Dashboard() {
                       <button
                         type="button"
                         onClick={() => setShowConfirmPassword(!showConfirmPassword)}
-                        className="absolute inset-y-0 right-0 px-3.5 flex items-center text-slate-400 hover:text-emerald-500 transition"
+                        className="absolute inset-y-0 right-0 px-3.5 flex items-center text-slate-400 hover:text-emerald-500 transition cursor-pointer"
                       >
                         {showConfirmPassword ? '🙈' : '👁️'}
                       </button>
@@ -1078,13 +1240,13 @@ export default function Dashboard() {
                 <button
                   type="submit"
                   disabled={authLoading}
-                  className="w-full py-3.5 bg-gradient-to-r from-emerald-600 via-emerald-500 to-teal-600 hover:brightness-110 transition-all font-extrabold rounded-xl text-white shadow-md shadow-emerald-600/25 disabled:opacity-50 text-sm tracking-wide cursor-pointer"
+                  className="w-full py-3.5 bg-gradient-to-r from-emerald-600 via-emerald-500 to-teal-600 hover:brightness-110 transition-all font-extrabold rounded-2xl text-white shadow-lg shadow-emerald-600/25 disabled:opacity-50 text-sm tracking-wide cursor-pointer"
                 >
                   {authLoading
                     ? 'Authenticating...'
                     : authMode === 'signup'
-                    ? 'Create Account →'
-                    : 'Sign In →'}
+                    ? 'Create Farmer Vault →'
+                    : 'Enter Dashboard →'}
                 </button>
               </form>
             </div>
@@ -1107,7 +1269,12 @@ export default function Dashboard() {
         : activeRecord?.soil_type
         ? toPureKannada(activeRecord.soil_type, 'ಮಣ್ಣು')
         : null)) ||
-    (sidebarLang !== 'en' && activeLlm?.localized_soil_type) ||
+    (sidebarLang === 'hi' &&
+      (activeLlm?.localized_soil_type
+        ? toPureHindi(activeLlm.localized_soil_type, 'मिट्टी')
+        : activeRecord?.soil_type
+        ? toPureHindi(activeRecord.soil_type, 'मिट्टी')
+        : null)) ||
     activeRecord?.soil_type ||
     null;
 
@@ -1120,7 +1287,12 @@ export default function Dashboard() {
         : activeRecord?.crop || activeRecord?.recommended_crop
         ? translateCropToKannada(activeRecord.crop || activeRecord.recommended_crop)
         : null)) ||
-    (sidebarLang !== 'en' && activeLlm?.localized_crops) ||
+    (sidebarLang === 'hi' &&
+      (activeLlm?.localized_crops
+        ? translateCropToHindi(activeLlm.localized_crops)
+        : activeRecord?.crop || activeRecord?.recommended_crop
+        ? translateCropToHindi(activeRecord.crop || activeRecord.recommended_crop)
+        : null)) ||
     activeRecord?.crop ||
     activeRecord?.recommended_crop ||
     'Upload a sample to match';
@@ -1136,7 +1308,8 @@ export default function Dashboard() {
   const activeDeficiency =
     (sidebarLang === 'kn' &&
       toPureKannada(activeLlm?.localized_deficiency || activeRecord?.deficiency_status, 'ಸಮತೋಲಿತ')) ||
-    (sidebarLang !== 'en' && activeLlm?.localized_deficiency) ||
+    (sidebarLang === 'hi' &&
+      toPureHindi(activeLlm?.localized_deficiency || activeRecord?.deficiency_status, 'संतुलित')) ||
     activeRecord?.deficiency_status ||
     'Balanced';
 
@@ -1165,10 +1338,9 @@ export default function Dashboard() {
   const displayReportSoilType =
     sidebarLang === 'kn'
       ? toPureKannada(reportLlm?.localized_soil_type || reportRecord?.soil_type || activeSoilType, 'ಮಣ್ಣು')
-      : (sidebarLang !== 'en' && reportLlm?.localized_soil_type) ||
-        reportRecord?.soil_type ||
-        activeSoilType ||
-        '—';
+      : sidebarLang === 'hi'
+      ? toPureHindi(reportLlm?.localized_soil_type || reportRecord?.soil_type || activeSoilType, 'मिट्टी')
+      : reportRecord?.soil_type || activeSoilType || '—';
 
   const degradationTrend = analyzeDegradationTrend(records);
   const voiceScript = buildVoiceAdvisoryScript(reportRecord, reportAdvisory, voiceLanguage, sidebarLang);
@@ -1220,21 +1392,29 @@ export default function Dashboard() {
       console.warn('Advisor API unavailable, using contextual summary:', err);
     }
 
-    const knSoil = toPureKannada(soilLabel, 'ಮಣ್ಣು');
-    const knCrops = [...new Set([
-      ...reportAdvisory.primaryCrops,
-      ...reportAdvisory.milletsAndGrains,
-      ...reportAdvisory.floricultureAndHorticulture,
-    ])];
+    const allCrops = [
+      ...new Set([
+        ...reportAdvisory.primaryCrops,
+        ...reportAdvisory.milletsAndGrains,
+        ...reportAdvisory.floricultureAndHorticulture,
+      ]),
+    ];
 
     if (sidebarLang === 'kn') {
+      const knSoil = toPureKannada(soilLabel, 'ಮಣ್ಣು');
       const knAdvice = toPureKannada(reportLlm?.advisory_text || reportAdvisory.interventions[0], 'ಸಾವಯವ ಗೊಬ್ಬರ ಬಳಸಿ');
       setAdvisorReply(
-        `${knSoil} (${healthText}) ಸೂಕ್ತ ಬೆಳೆಗಳು: ${knCrops.join(', ')}. ಸಲಹೆ: ${knAdvice}.`
+        `${knSoil} (${healthText}) ಸೂಕ್ತ ಬೆಳೆಗಳು: ${allCrops.join(', ')}. ಸಲಹೆ: ${knAdvice}.`
+      );
+    } else if (sidebarLang === 'hi') {
+      const hiSoil = toPureHindi(soilLabel, 'मिट्टी');
+      const hiAdvice = toPureHindi(reportLlm?.advisory_text || reportAdvisory.interventions[0], 'जैविक खाद का उपयोग करें');
+      setAdvisorReply(
+        `${hiSoil} (${healthText}) के लिए उपयुक्त फसलें: ${allCrops.join(', ')}। सलाह: ${hiAdvice}।`
       );
     } else {
       setAdvisorReply(
-        `${soilLabel} (Health ${healthText}) suitable crops: ${knCrops.join(', ')}. ${reportAdvisory.interventions[0]}`
+        `${soilLabel} (Health ${healthText}) suitable crops: ${allCrops.join(', ')}. ${reportAdvisory.interventions[0]}`
       );
     }
     setAskingAdvisor(false);
@@ -1700,7 +1880,13 @@ export default function Dashboard() {
                     type="text"
                     value={advisorQuestion}
                     onChange={(e) => setAdvisorQuestion(e.target.value)}
-                    placeholder={sidebarLang === 'kn' ? 'ಬೆಳೆ ಅಥವಾ ಮಣ್ಣಿನ ಬಗ್ಗೆ ಕೇಳಿ...' : 'Ask about crops or soil...'}
+                    placeholder={
+                      sidebarLang === 'kn'
+                        ? 'ಬೆಳೆ ಅಥವಾ ಮಣ್ಣಿನ ಬಗ್ಗೆ ಕೇಳಿ...'
+                        : sidebarLang === 'hi'
+                        ? 'फ़सल या मिट्टी के बारे में पूछें...'
+                        : 'Ask about crops or soil...'
+                    }
                     className={`flex-1 border rounded-xl px-4 py-2.5 text-sm ${inputSurface}`}
                   />
                   <button
@@ -1755,7 +1941,11 @@ export default function Dashboard() {
                           <td className="py-3.5 px-4 font-bold">{rec.sample_name}</td>
                           <td className="py-3.5 px-4">
                             <span className={`px-3 py-1 rounded-full border font-extrabold ${isDarkMode ? 'bg-emerald-500/15 border-emerald-500/30 text-emerald-400' : 'bg-emerald-50 border-emerald-200 text-emerald-800'}`}>
-                              {sidebarLang === 'kn' ? toPureKannada(rec.soil_type, 'ಮಣ್ಣು') : rec.soil_type || '—'}
+                              {sidebarLang === 'kn'
+                                ? toPureKannada(rec.soil_type, 'ಮಣ್ಣು')
+                                : sidebarLang === 'hi'
+                                ? toPureHindi(rec.soil_type, 'मिट्टी')
+                                : rec.soil_type || '—'}
                             </span>
                           </td>
                           <td className="py-3.5 px-4 font-mono">
@@ -1771,7 +1961,11 @@ export default function Dashboard() {
                             </span>
                           </td>
                           <td className="py-3.5 px-4 font-semibold">
-                            {sidebarLang === 'kn' ? translateCropToKannada(rec.recommended_crop) : rec.recommended_crop}
+                            {sidebarLang === 'kn'
+                              ? translateCropToKannada(rec.recommended_crop)
+                              : sidebarLang === 'hi'
+                              ? translateCropToHindi(rec.recommended_crop)
+                              : rec.recommended_crop}
                           </td>
                           <td className="py-3.5 px-4">
                             <button
