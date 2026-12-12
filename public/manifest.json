@@ -1,0 +1,22 @@
+{
+  "name": "SoilSense AI - Soil & Crop Advisory",
+  "short_name": "SoilSense AI",
+  "description": "Mobile-first soil health diagnostics, nutrient deficiency analysis, and crop advisory in Kannada, Hindi, and English.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0b120e",
+  "theme_color": "#16a34a",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
